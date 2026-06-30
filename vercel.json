@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/fmapi/:path*",
+      "destination": "https://fm.idiosol.com/fmi/data/:path*"
+    },
+    {
+      "source": "/((?!fmapi).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
